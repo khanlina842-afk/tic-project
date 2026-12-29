@@ -59,12 +59,12 @@ table {
   margin: 15px 0;
 }
 th, td {
-  border: 1px solid #c8a1e3;
+  border: 1px solid #7030a0;
   padding: 8px;
   text-align: left;
 }
 th {
-  background-color: #dbe9f6;
+  background-color: #c8a0e5;
 }
 a {
   overflow-wrap: break-word;
